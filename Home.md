@@ -18,10 +18,12 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 ***
 * import Json file into mongo
 
-    def self.load_hash(file_path)
- 
-      file=File.read(file_path)
-    
-      JSON.parse(file)
- 
-    end
+`def self.load_all(file_path)
+
+  	file = File.read(file_path)
+
+  	hash = JSON.parse(file)
+
+  	self.collection.insert_many(hash)
+
+  end`
