@@ -21,6 +21,8 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 * * options:
 * * * connect_timeout: 15
 
+* configuring Environment variable - https://devcenter.heroku.com/articles/config-vars
+
 ***
 
 * rails g rspec:install
