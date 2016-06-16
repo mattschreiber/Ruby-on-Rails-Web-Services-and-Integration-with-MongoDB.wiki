@@ -12,6 +12,17 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 
 ***
 
+* Deploying to Heroku
+* * update yml file to add 
+* * production:
+* * clients:
+* * default:
+* * uri:<%=ENV['MONGOLAB_URI']%>
+* * options:
+* * * connect_timeout: 15
+
+***
+
 * rails g rspec:install
 
 
