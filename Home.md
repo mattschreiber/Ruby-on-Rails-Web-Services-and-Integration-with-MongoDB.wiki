@@ -51,6 +51,8 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 ** get ’photos/:id/show’, to: ’photos#show’, as: ’photos_show’
 
 
+***
 
+* Polymorphic - Embedding same document into several different parent type
 
 
