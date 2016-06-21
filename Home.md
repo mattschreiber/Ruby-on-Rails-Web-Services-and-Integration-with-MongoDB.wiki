@@ -56,3 +56,12 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 * Polymorphic - Embedding same document into several different parent type
 
 
+*** 
+
+* to add updated_time when using upsert (created_time will be nil)
+
+* *     before_upsert do |doc|
+* *     doc.set_updated_at
+* *     end
+
+
