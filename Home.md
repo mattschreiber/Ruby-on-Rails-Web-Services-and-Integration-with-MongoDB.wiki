@@ -44,18 +44,11 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 
 ***
 
-need to add 
-
-config.generators { |g| g.orm :active_record} to config/application.rb
-
-to be able to run migration for creating Geolocation index (i.e. rails g migration AddIndexToPlaces)
-
-
 ** * custom routing example (from module 2 programming assignment)
 
-#get ’photos/show’
+**  get ’photos/show’
 
-get ’photos/:id/show’, to: ’photos#show’, as: ’photos_show’
+** get ’photos/:id/show’, to: ’photos#show’, as: ’photos_show’
 
 
 
