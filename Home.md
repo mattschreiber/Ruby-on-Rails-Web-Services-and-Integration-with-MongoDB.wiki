@@ -65,3 +65,10 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 * *     end
 
 
+***
+
+* Use store_in to map collection name to model name
+* *  store_in collection: 'name_of_collection'
+* * i.e. class MedicalRecord
+* * store_in collection: 'medical'
+
