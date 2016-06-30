@@ -28,10 +28,11 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 * rails g rspec:install
 * rails g mongoid:config
 * add Mongoid.load!("./config/mongoid.yml") to config/application.rb
+
 ***
 * import Json file into mongo
 
-`def self.load_all(file_path)
+      ` def self.load_all(file_path)
 
   	file = File.read(file_path)
 
