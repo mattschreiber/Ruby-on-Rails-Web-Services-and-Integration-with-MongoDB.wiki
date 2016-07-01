@@ -93,3 +93,9 @@ Mime::Type.register "application/vnd.myorgmovies.v2+json", :v2json
 
   * Now have access to `version 2` of our model
     - note replacement of `name` with `first/last_name`
+
+
+***
+support compression
+
+config.middleware.use Rack::Deflater
