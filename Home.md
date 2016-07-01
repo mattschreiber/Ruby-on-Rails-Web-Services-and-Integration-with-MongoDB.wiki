@@ -73,3 +73,23 @@ Welcome to the Ruby-on-Rails-Web-Services-and-Integration-with-MongoDB wiki!
 * * i.e. class MedicalRecord
 * * store_in collection: 'medical'
 
+
+***
+
+### Format Version Solution (vendor media type)
+
+  * Use/define a different media type from format
+    - `type / vnd. producer's name followed by product's name [+suffix]`
+
+  * Register the format within your application, with a format abbreviation
+  (e.g., `v2json`)
+
+```ruby
+#config/initializers/mime_types.rb`
+# Be sure to restart your server when you modify this file.
+# Add new mime types for use in respond_to blocks:
+Mime::Type.register "application/vnd.myorgmovies.v2+json", :v2json
+```
+
+  * Now have access to `version 2` of our model
+    - note replacement of `name` with `first/last_name`
