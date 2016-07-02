@@ -99,3 +99,11 @@ Mime::Type.register "application/vnd.myorgmovies.v2+json", :v2json
 support compression
 
 config.middleware.use Rack::Deflater
+
+
+***
+
+If **HTTP_IF_UNMODIFIED_SINCE** is supplied
+* Use **fresh_when** to populate response with current Etag and Last-Modified
+* Continue if request date later than or equal to current state
+* Else report conflict and make no changes
