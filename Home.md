@@ -12,14 +12,14 @@
 
 ***
 
-* Deploying to Heroku
-* * update yml file to add 
-* * production:
-* * clients:
-* * default:
-* * uri:<%=ENV['MONGOLAB_URI']%>
-* * options:
-* * * connect_timeout: 15
+### Deploying to Heroku 
+update yml file to add  
+production:  
+clients:    
+default:  
+uri:<%=ENV['MONGOLAB_URI']%>  
+options:   
+connect_timeout: 15   
 
 * configuring Environment variable - https://devcenter.heroku.com/articles/config-vars
 
